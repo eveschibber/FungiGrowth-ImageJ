@@ -20,8 +20,8 @@
   <img src="https://img.shields.io/badge/Batch-0.2.25-2f7d4a?style=flat-square" alt="Batch version">
   <img src="https://img.shields.io/badge/Analysis-Python-3776AB?style=flat-square" alt="Python analysis">
   <img src="https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square" alt="MIT License">
-  <a href="https://doi.org/10.5281/zenodo.25013328">
-    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25013328-blue?style=flat-square" alt="DOI">
+  <a href="https://doi.org/10.5281/zenodo.25016331">
+    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25016331-blue?style=flat-square" alt="DOI">
   </a>
 </p>
 
@@ -449,9 +449,9 @@ The preferred citation metadata are provided in [`CITATION.cff`](CITATION.cff). 
 
 FungiGrowthJ is archived through Zenodo so that each GitHub release is preserved as a citable software version:
 
-- **Concept DOI (all versions):** [10.5281/zenodo.25013328](https://doi.org/10.5281/zenodo.25013328)
+- **Concept DOI (all versions):** [10.5281/zenodo.25016331](https://doi.org/10.5281/zenodo.25016331)
 
-[![DOI](https://zenodo.org/badge/github/1395516761.svg)](https://doi.org/10.5281/zenodo.25013328).
+[![DOI](https://zenodo.org/badge/github/1395516761.svg)](https://doi.org/10.5281/zenodo.25016331).
 
 For reproducibility, cite the **version-specific DOI** corresponding to the exact release used in your work (available on the Zenodo record page). Zenodo also provides the **concept DOI** above, which always resolves to the latest archived version of the software.
 
