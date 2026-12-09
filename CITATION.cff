@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "FungiGrowthJ: Reproducible image analysis of fungal colony growth in Fiji/ImageJ"
+type: software
+authors:
+  - family-names: "Figueroa Schibber"
+    given-names: "Evelyn"
+    # orcid: "https://orcid.org/0009-0009-4223-8846"
+version: "1.0.0"
+doi: 10.5281/zenodo.25013328
+date-released: 2026-12-09
+license: MIT
+repository-code: "https://github.com/eveschibber/FungiGrowthJ"
+abstract: "Open-source workflow for reproducible, calibrated, and traceable image-based measurement of fungal colony growth from Petri-dish photographs in Fiji/ImageJ, paired with a downstream Python analysis notebook."
+keywords:
+  - ImageJ
+  - Fiji
+  - fungal growth
+  - image analysis
+  - colony morphology
+  - reproducibility
